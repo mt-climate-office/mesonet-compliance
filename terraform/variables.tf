@@ -32,9 +32,9 @@ variable "bucket_name" {
 }
 
 variable "api_base" {
-  description = "Mesonet API base. mesonet2 (AWS, public); the legacy mesonet. host resolves to a private IP on campus."
+  description = "Mesonet API base: the public CloudFront edge (mesonet.climate.umt.edu since the 2026-12-15 DNS flip; mesonet2 is an alias)."
   type        = string
-  default     = "https://mesonet2.climate.umt.edu/api/v2"
+  default     = "https://mesonet.climate.umt.edu/api/v2"
 }
 
 # ── Schedule and alarms ──

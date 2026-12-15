@@ -7,7 +7,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { buildSummary } from './mesonet-compliance.js';
 
-export const DEFAULT_API = 'https://mesonet2.climate.umt.edu/api/v2';
+export const DEFAULT_API = 'https://mesonet.climate.umt.edu/api/v2';
 export const TIMEOUT_MS = 25_000;      // the API gateway gives up at 30 s
 export const MAX_BYTES = 2048;
 

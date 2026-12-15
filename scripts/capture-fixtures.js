@@ -56,7 +56,7 @@ const out = {
   'latest.json': latest.filter((r) => pick.has(r.station)),
   'elements_all.json': elementRows.filter((r) => pick.has(r.station)),
   'maintenance.json': maintenance.filter((m) => pick.has(m.station) || orphans.includes(m.station)).map(scrub),
-  'meta.json': { captured_at: now, api: 'https://mesonet2.climate.umt.edu/api/v2', stations: [...pick].sort(), orphans },
+  'meta.json': { captured_at: now, api: 'https://mesonet.climate.umt.edu/api/v2', stations: [...pick].sort(), orphans },
 };
 // latest[0] defines the wide-key map; keep the first row's full column set first.
 out['latest.json'].sort((x, y) => Object.keys(y).length - Object.keys(x).length);
