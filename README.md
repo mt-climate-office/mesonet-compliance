@@ -174,7 +174,7 @@ node bin/summarize.js                     # live API → out/summary.json
 node bin/summarize.js --snapshot <dir>    # saved responses instead
 ```
 
-It reads three endpoints on `mesonet2.climate.umt.edu/api/v2`: `/stations/`,
+It reads three endpoints on `mesonet.climate.umt.edu/api/v2`: `/stations/`,
 `/latest/` and `/elements/?all=true`. Each request times out at 25 s (the
 gateway stops at 30 s) and retries twice.
 

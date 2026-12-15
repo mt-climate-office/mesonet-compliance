@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Tier** | Derived product: headline counts of which stations are reporting and healthy |
-| **Built from** | The Mesonet API: [`/api/v2/stations/`](https://mesonet2.climate.umt.edu/api/v2/stations/?type=json), [`/api/v2/latest/`](https://mesonet2.climate.umt.edu/api/v2/latest/?type=json) and [`/api/v2/elements/?all=true`](https://mesonet2.climate.umt.edu/api/v2/elements/?all=true&type=json) |
+| **Built from** | The Mesonet API: [`/api/v2/stations/`](https://mesonet.climate.umt.edu/api/v2/stations/?type=json), [`/api/v2/latest/`](https://mesonet.climate.umt.edu/api/v2/latest/?type=json) and [`/api/v2/elements/?all=true`](https://mesonet.climate.umt.edu/api/v2/elements/?all=true&type=json) |
 | **Built by** | [mesonet-compliance](https://github.com/mt-climate-office/mesonet-compliance) (`src/mesonet-compliance.js`, run by `lambda/handler.js`) |
 | **Updated** | Every 15 minutes, at :07, :22, :37 and :52 past the hour |
 | **Quality control** | None of its own. It counts stations by fixed rules (below); it does not clean, flag or correct any observation. |
