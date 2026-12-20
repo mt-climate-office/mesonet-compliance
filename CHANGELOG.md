@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Terraform tags every resource with `Stack` (`mesonet-compliance`) and
+  `IndexCode` (`var.index_code`, default `MFR044`), the cost tags of the
+  mco-aws asset catalog. Tag-only: no resource is replaced.
+
 ## 0.1.1 (2026-10-22)
 
 - `installedInYear` reads `date_installed` as the Montana calendar date it
